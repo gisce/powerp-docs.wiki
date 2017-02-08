@@ -1,6 +1,6 @@
 # Welcome to the powerp-docs wiki!
 
-Read **the basics** on the [README.md file](https://github.com/gisce/powerp-docs)
+Read **the basics** on the [README.md file](https://github.com/gisce/powerp-docs#powerp-documentation)
 
 **Before documenting** you should read the [Style and code guide page] -- TODO
 And know the [structure of the documentation] -- TODO, briefly explained in the README.md
