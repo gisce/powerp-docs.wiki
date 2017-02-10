@@ -5,7 +5,7 @@ Read **the basics** on the [README.md file](https://github.com/gisce/powerp-docs
 **Before documenting** you should read the [Style and code guide page] -- TODO
 And know the [structure of the documentation] -- TODO, briefly explained in the README.md
 
-To get more info about **running the documentation locally**, check out the [build page] -- TODO
+To get more info about **running the documentation locally**, check out the [build page](https://github.com/gisce/powerp-docs/wiki/Build!---Displaying-the-Docs)
 
 To get more info about **translating the documentation**, check out the [translation page] -- TODO
 
