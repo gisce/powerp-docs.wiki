@@ -7,7 +7,7 @@ And know the [structure of the documentation] -- TODO, briefly explained in the 
 
 To get more info about **running the documentation locally**, check out the [build page](https://github.com/gisce/powerp-docs/wiki/Build!---Displaying-the-Docs)
 
-To get more info about **translating the documentation**, check out the [translation page] -- TODO
+To get more info about **translating the documentation**, check out the [translation page](https://github.com/gisce/powerp-docs/wiki/Translate!----build-your-docs-on-any-language)
 
 If you can't **merge your PR**, check out the [merge page](https://github.com/gisce/powerp-docs/wiki/Merge!---Conflict-with-origin-master)
 
